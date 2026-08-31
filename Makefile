@@ -6,6 +6,7 @@ BASE_ROM := Faxanadu_(USA)_(Rev_A)_512k.nes
 PATCH_ROM_512KB := Faxanadu_(USA)_(Rev_A)_512k.nes
 PATCH_ROM := Faxanadu_(USA)_(Rev_A).nes
 COMPILE_OPTS := -D ROM_512KB -D MMC3_NO_DEFINE_CALL_UPDATE_SOUND
+BHOP_COMPILE_OPTS := -D MMC=3
 LINK_OPTS :=
 DEMO_CFG_NAME := democfg.json5 
 
